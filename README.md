@@ -1,54 +1,42 @@
-# Python Expense Tracker
+# My Expense Tracker
 
-This is a small project I built while learning Python. I wanted something useful, so I made an expense tracker — I can add my daily expenses and it shows me the total.
+This is a small Python project I made while learning. I add my daily
+expenses in a window and it shows my total automatically.
 
-It has two ways to use it:
-- `gui.py` — opens a small window, like a calculator app
-- `expense_tracker.py` — run it from the terminal
+Earlier I made it with terminal commands. That was slow and confusing,
+so I removed all commands. Now it is only a simple window app.
 
 ## How to run
 
-For the window version:
+1. Open this folder in VS Code.
+2. Open `gui.py`.
+3. Press the **Run button** (▶) at the top right.
 
-```bash
-python gui.py
-```
-
-For the terminal version:
-
-```bash
-python expense_tracker.py add 250 Food "Lunch with friends"
-python expense_tracker.py add 120 Travel "Bus fare"
-python expense_tracker.py list
-python expense_tracker.py summary
-```
+That is all. No terminal commands to type.
 
 ## What it can do
 
-- Add an expense with amount, category and description
-- Show all expenses in a list
-- Calculate the total automatically
-- Monthly summary, category wise
-- Delete an expense
-- Export to CSV file
-- Expenses are saved in a JSON file, so they don't disappear when I close it
+- Add an expense: amount, category and note
+- See all expenses in a list
+- Total calculates automatically
+- Search expenses by name
+- Delete a selected expense
+- Expenses are saved, so they stay after closing the app
 
-## Run tests
+## Files
 
-```bash
-python -m unittest
-```
+- `gui.py` — the app window I see and click
+- `expense_tracker.py` — saves and loads my expenses
+- `test_expense_tracker.py` — small tests I run with the Run button
 
 ## What I learned
 
-- How classes work in Python (I made an `Expense` class and an `ExpenseTracker` class)
-- Saving data in a JSON file and loading it again
-- Taking input from the terminal with `argparse`
-- Making a small GUI window with `tkinter`
-- Writing simple unit tests
+- Making a window with tkinter
+- Buttons, entry boxes and a list box
+- Saving data in a JSON file
+- Keeping code small and simple is better than adding many features
 
 ## Next I want to add
 
 - [ ] Monthly budget limit with a warning
-- [ ] Search expenses by name
 - [ ] A simple chart for monthly spending
