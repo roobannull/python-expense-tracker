@@ -18,10 +18,13 @@ def save_expenses(expenses):
 
 
 def add_expense(expenses, amount, category, note):
+    category = category.strip()
+    if category == "":
+        category = "Other"
     expense = {
         "amount": amount,
         "category": category,
-        "note": note,
+        "note": note.strip(),
         "date": str(date.today()),
     }
     expenses.append(expense)
