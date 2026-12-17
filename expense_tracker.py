@@ -22,7 +22,7 @@ def add_expense(expenses, amount, category, note):
     if category == "":
         category = "Other"
     expense = {
-        "amount": amount,
+        "amount": round(amount, 2),
         "category": category,
         "note": note.strip(),
         "date": str(date.today()),
@@ -35,4 +35,4 @@ def total_amount(expenses):
     total = 0
     for expense in expenses:
         total = total + expense["amount"]
-    return total
+    return round(total, 2)

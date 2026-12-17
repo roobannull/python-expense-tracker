@@ -15,5 +15,8 @@ assert len(expense_tracker.load_expenses()) == 3
 assert expenses[2]["category"] == "Other"
 assert expenses[2]["note"] == "Notebook"
 
+expense_tracker.add_expense(expenses, 10.577, "Food", "Tea")
+assert expenses[3]["amount"] == 10.57
+
 os.remove("test_expenses.json")
 print("All tests passed")
